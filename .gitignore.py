@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.venv
+
+.coverage
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
